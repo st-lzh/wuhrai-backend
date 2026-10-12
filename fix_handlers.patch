@@ -1,0 +1,17 @@
+--- pkg/http/handlers.go.orig2024-01-01 00:00:00.000000000 +0000
++++ pkg/http/handlers.go2024-01-01 00:00:01.000000000 +0000
+@@ -325,6 +325,7 @@
+ MaxIterations   int    `json:"maxIterations,omitempty"`
+ StreamingOutput bool   `json:"streamingOutput,omitempty"`
++IsK8sMode       *bool  `json:"isK8sMode,omitempty"` // 🔥 关键：添加K8s模式参数
+ }
+ 
+ // QueryRequest represents a query request to the API
+@@ -338,6 +339,7 @@
+ Model           string            `json:"model,omitempty"`
+ Provider        string            `json:"provider,omitempty"`
+ ExtraParams     map[string]string `json:"extraParams,omitempty"`
++IsK8sMode       *bool             `json:"isK8sMode,omitempty"` // 🔥 关键：添加K8s模式参数
+ }
+ 
+ // QueryResponse represents a non-streaming query response

@@ -1,0 +1,23 @@
+# MCP服务器配置示例
+
+servers:
+  # Node.js测试服务器
+  - name: test-server-node
+    command: node
+    args:
+      - /Users/hyflog/Documents/job/wuhrai/backend/mcp-test-server.js
+    env:
+      NODE_ENV: production
+
+  # Python测试服务器
+  - name: test-server-python
+    command: python3
+    args:
+      - /Users/hyflog/Documents/job/wuhrai/backend/mcp-test-server.py
+
+  # HTTP示例 (如果有HTTP MCP服务器)
+  # - name: http-server
+  #   url: http://localhost:3000
+  #   auth:
+  #     type: bearer
+  #     token: your-token-here
